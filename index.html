@@ -29,8 +29,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261025qr">
-  <script src="config.js?v=20261213zoom" defer></script>
-  <script src="script.js" defer></script>
+  <script src="config.js?v=20261213zoom2" defer></script>
+  <script src="script.js?v=20261213zoom2" defer></script>
 </head>
 <body class="invitation-locked">
   <div class="envelope-screen" id="envelopeScreen" role="dialog" aria-modal="true" aria-labelledby="introTitle">
@@ -154,6 +154,7 @@
           <div class="zoom-note">
             <span class="zoom-flower" aria-hidden="true">❧</span>
             <p><strong>Modalidad: transmisión por Zoom.</strong><br>Toca el botón para unirte a la transmisión.</p>
+            <p class="zoom-data" id="zoomData" hidden><span id="zoomIdRow">ID de reunión: <strong id="zoomId"></strong></span><span id="zoomPassRow" hidden><br>Código de acceso: <strong id="zoomPass"></strong></span></p>
             <a class="zoom-button" id="zoomLink" href="#" target="_blank" rel="noopener noreferrer" hidden>INGRESAR A LA TRANSMISIÓN ↗</a>
             <span class="zoom-pending" id="zoomPending">ENLACE DISPONIBLE PRÓXIMAMENTE</span>
           </div>
