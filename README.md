@@ -5,8 +5,8 @@
 Esta es la invitación a nuestra boda. Queríamos que llegara a todos, estén donde estén, así que la hicimos en forma de página web: un sobre que se abre con un sello de cera, en verde salvia y marfil.
 
 - **Fecha:** domingo 13 de diciembre de 2026
-- **Hora en Bolivia:** 2:30 p. m.
-- **Hora en Brasil** (Brasilia): 3:30 p. m.
+- **Hora en Bolivia:** 3:00 p. m.
+- **Hora en Brasil** (Brasilia): 4:00 p. m.
 - **Modalidad:** transmisión en vivo por Zoom
 
 > «Así que ya no son dos, sino una sola carne. Por lo tanto, lo que Dios ha unido, que no lo separe ningún hombre». — Mateo 19:6
@@ -47,7 +47,7 @@ Los datos que pueden cambiar están en `config.js`:
 ```js
 window.WEDDING_CONFIG = {
   nombres: ["Joselito", "Hedria"],
-  fecha: "2026-12-13T14:30:00-04:00",
+  fecha: "2026-12-13T15:00:00-04:00",
   zoom: { enlace: "" },
   fotos: {
     principal: "assets/hedria-joselito.webp",
