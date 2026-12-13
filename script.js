@@ -25,7 +25,7 @@
   if (zoomId) { label("zoomId", zoomId); el("zoomData").hidden = false; }
   if (zoomPass) { label("zoomPass", zoomPass); el("zoomPassRow").hidden = false; el("zoomData").hidden = false; }
 
-  const target = new Date(c.fecha || "2026-12-13T15:00:00-04:00").getTime();
+  const target = new Date(c.fecha || "2026-12-13T15:30:00-04:00").getTime();
   const pad = n => String(n).padStart(2, "0");
   function countdown() {
     if (!Number.isFinite(target)) return;

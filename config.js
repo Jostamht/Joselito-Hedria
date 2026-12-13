@@ -1,7 +1,7 @@
 // Datos de la invitación oficial. Modifica únicamente los campos que necesites.
 window.WEDDING_CONFIG = {
   nombres: ["Joselito", "Hedria"],
-  fecha: "2026-12-13T15:00:00-04:00", // Bolivia, 3:00 p. m.; Brasil (Brasilia), 4:00 p. m.
+  fecha: "2026-12-13T15:30:00-04:00", // Bolivia, 3:30 p. m.; Brasil (Brasilia), 4:30 p. m.
   zoom: {
     enlace: "https://jworg.zoom.us/j/99637555349?pwd=WmpaaXR3ZnFxUDVpcjkrbkZPU3F6QT09", // Enlace de la transmisión
     id: "996 3755 5349", // ID de reunión
