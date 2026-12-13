@@ -58,7 +58,7 @@ window.WEDDING_CONFIG = {
 };
 ```
 
-**Enlace de Zoom.** Todavía no está publicado. Cuando esté listo, puede ponerse en `zoom.enlace` (debe empezar con `https://`), y aparecerá el botón «Ingresar a la transmisión». También puede dejarse vacío y enviarse por mensaje privado a cada invitado.
+**Enlace de Zoom.** Está en `zoom.enlace` (debe empezar con `https://`). Si se deja vacío, el botón «Ingresar a la transmisión» se oculta.
 
 **Foto y QR.** Para cambiarlos se sube la imagen nueva a `assets/` y se actualiza la ruta en `config.js`.
 
