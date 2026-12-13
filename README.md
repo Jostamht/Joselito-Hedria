@@ -19,7 +19,7 @@ Esta es la invitación a nuestra boda. Queríamos que llegara a todos, estén do
 4. **Cuenta regresiva.** Los días, horas, minutos y segundos que faltan.
 5. **Mateo 19:6.** El versículo que nos acompaña.
 6. **Nuestra foto.** «Acompáñanos desde donde estés».
-7. **Zoom.** Las horas de Bolivia y Brasil, y el aviso de que el enlace llegará días antes.
+7. **Zoom.** Las horas de Bolivia y Brasil, y el botón para entrar a la transmisión.
 8. **Un detalle con cariño.** Un código QR para quien quiera hacernos un regalo.
 9. **Cierre.** «Gracias por ser parte de nuestra historia».
 

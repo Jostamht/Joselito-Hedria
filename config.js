@@ -3,7 +3,7 @@ window.WEDDING_CONFIG = {
   nombres: ["Joselito", "Hedria"],
   fecha: "2026-12-13T14:30:00-04:00", // Bolivia, 2:30 p. m.; Brasil (Brasilia), 3:30 p. m.
   zoom: {
-    enlace: "" // Se enviará días antes; al completar aquí aparecerá el botón
+    enlace: "https://jworg.zoom.us/j/99637555349?pwd=WmpaaXR3ZnFxUDVpcjkrbkZPU3F6QT09" // Enlace de la transmisión
   },
   fotos: {
     principal: "assets/hedria-joselito.webp", // Fotografía oficial de la pareja
